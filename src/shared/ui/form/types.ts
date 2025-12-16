@@ -35,12 +35,18 @@ export type FormField = {
   multiple?: boolean;
 };
 
+export type FormValues = Record<string, unknown>;
+
+export type FormErrors = Record<string, string>;
+
 export type FormSchema = {
   title?: string;
   submitLabel: string;
   fields: FormField[];
-  initialValues?: Record<string, unknown>;
+  initialValues?: FormValues;
   showReset?: boolean;
   method?: "POST" | "PUT" | "PATCH";
   validateBeforeSubmit?: boolean;
+
+  validate?: (values: FormValues) => FormErrors;
 };

@@ -54,4 +54,18 @@ export const registerForm: FormSchema = {
     password: "",
     confirmPassword: "",
   },
+
+  validate(values: Record<string, unknown>) {
+    const errors: Record<string, string> = {};
+
+    if (
+      typeof values.password === "string" &&
+      typeof values.confirmPassword === "string" &&
+      values.password !== values.confirmPassword
+    ) {
+      errors.confirmPassword = "Паролі не співпадають";
+    }
+
+    return errors;
+  },
 };
