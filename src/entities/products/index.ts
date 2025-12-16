@@ -1,3 +1,4 @@
+// ===== Types =====
 export type {
   Product,
   ProductPreview,
@@ -7,7 +8,15 @@ export type {
 } from "./model/types";
 
 export type { ProductVolumeOption } from "./model/volume.types";
-export type { RecentlyViewedItem } from "./model/recently-viewed.types";
+
+// ===== Enums / constants =====
 export { ProductVolume } from "./model/volume.types";
 
+// ===== Domain logic =====
+export { enrichProductWithAutoTags } from "./model/enrichProduct";
+
+// ===== Keywords (domain knowledge) =====
+export { CONDITION_KEYWORDS, NEEDS_KEYWORDS } from "./model/keywords";
+
+// ===== Utils =====
 export { generateVolumeLabel } from "./lib/volume";

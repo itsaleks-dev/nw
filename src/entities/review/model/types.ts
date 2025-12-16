@@ -14,3 +14,9 @@ export type Review = {
   createdAt: string;
   updatedAt: string;
 };
+
+export type ReviewStats = {
+  average: number;
+  count: number;
+  stars: Record<ReviewRating, number>;
+};

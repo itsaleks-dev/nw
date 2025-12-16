@@ -1,1 +1,2 @@
-export type { Review, ReviewStatus } from "./model/types";
+export type { Review, ReviewStatus, ReviewRating, ReviewStats } from "./model/types";
+export { calcReviewStats } from "./model/calcReviewStats";
