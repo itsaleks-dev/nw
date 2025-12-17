@@ -24,4 +24,32 @@ export const background = {
       top: "#d4e6ff",
     },
   },
-} as const;
+};
+
+export const backgroundDark = {
+  bg: {
+    page: "#0f1115",
+    header: "#0f1115",
+    nav: "#181a20",
+
+    surface: {
+      default: "#16181d",
+      soft: "#1c1f26",
+      hover: "#23262f",
+    },
+
+    overlay: "rgba(0, 0, 0, 0.55)",
+
+    input: {
+      default: "#1c1f26",
+      focus: "#23262f",
+    },
+
+    card: "#16181d",
+
+    badge: {
+      new: "#5c3a1a",
+      top: "#1f3a5c",
+    },
+  },
+};

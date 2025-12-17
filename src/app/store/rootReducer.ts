@@ -6,6 +6,9 @@ import { consultationUIReducer } from "@/features/consultation";
 import { cartReducer } from "@/features/cart/model";
 import { cartUIReducer } from "@/features/cart/model";
 import { productReducer } from "@/features/products/model/product.slice";
+import { searchReducer } from "@/features/search/model";
+import { burgerUIReducer } from "@/features/burger/model/burgerUI.slice";
+import { menuUIReducer } from "@/features/menu/model";
 
 export const rootReducer = combineReducers({
   auth: authReducer,
@@ -14,6 +17,9 @@ export const rootReducer = combineReducers({
   cart: cartReducer,
   cartUI: cartUIReducer,
   product: productReducer,
+  search: searchReducer,
+  burgerUI: burgerUIReducer,
+  menuUI: menuUIReducer,
 });
 
 export type RootState = ReturnType<typeof rootReducer>;

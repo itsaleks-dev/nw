@@ -14,7 +14,7 @@ export const selectProductSelected = createSelector([selectProductState], (s) =>
 
 export const selectIsProductsLoaded = createSelector(
   [selectProductState],
-  (s) => s.items.length > 0
+  (product) => product.items.length > 0
 );
 
 export const makeSelectProductBySlug = () =>

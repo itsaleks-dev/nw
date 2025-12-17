@@ -1,14 +1,13 @@
-import { ThemeProvider } from "styled-components";
+import { ThemeProvider } from "@/app/providers/ThemeProvider";
 
 import { AppRoutes } from "./routes";
 
 import { GlobalStyles } from "@/shared/styles/GlobalStyles";
-import { theme } from "@/shared/theme";
 import { ErrorBoundary, ErrorFallback } from "@/shared/ui/error-boundary";
 
 export function App() {
   return (
-    <ThemeProvider theme={theme}>
+    <ThemeProvider>
       <GlobalStyles />
 
       <ErrorBoundary fallback={<ErrorFallback />}>

@@ -1,5 +1,5 @@
 import { createAsyncThunk } from "@reduxjs/toolkit";
-import type { CartItem } from "@/shared/types/domain/user.types";
+import type { CartItem } from "@/entities/user";
 
 import { appServices } from "@/app/services";
 

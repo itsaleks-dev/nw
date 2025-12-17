@@ -1,1 +1,2 @@
-export { theme } from "./theme";
+export { lightTheme, darkTheme } from "./theme";
+export type { ThemeType } from "./theme";

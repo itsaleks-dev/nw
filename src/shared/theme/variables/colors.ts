@@ -10,4 +10,18 @@ export const colors = {
       star: "#f6b900",
     },
   },
-} as const;
+};
+
+export const colorsDark = {
+  text: {
+    primary: "#f1f1f1",
+    muted: "#b3b3b3",
+    placeholder: "#777777",
+    inverse: "#000000",
+    error: "#ff6b6b",
+
+    rating: {
+      star: "#f6b900",
+    },
+  },
+};

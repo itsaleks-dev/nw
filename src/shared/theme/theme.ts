@@ -1,7 +1,9 @@
 import {
   background,
+  backgroundDark,
   breakpoints,
   colors,
+  colorsDark,
   containers,
   fonts,
   mixins,
@@ -9,15 +11,26 @@ import {
   typography,
 } from "./variables";
 
-export const theme = {
+export const lightTheme = {
   background,
-  breakpoints,
   colors,
+  breakpoints,
   containers,
   fonts,
   mixins,
   shadows,
   typography,
-} as const;
+};
 
-export type ThemeType = typeof theme;
+export const darkTheme = {
+  background: backgroundDark,
+  colors: colorsDark,
+  breakpoints,
+  containers,
+  fonts,
+  mixins,
+  shadows,
+  typography,
+};
+
+export type ThemeType = typeof lightTheme;
