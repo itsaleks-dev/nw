@@ -20,6 +20,9 @@ export const lightTheme = {
   mixins,
   shadows,
   typography,
+  assets: {
+    logo: "/logo/logo_newsha.svg",
+  },
 };
 
 export const darkTheme = {
@@ -31,6 +34,9 @@ export const darkTheme = {
   mixins,
   shadows,
   typography,
+  assets: {
+    logo: "/logo/logo_newsha_white.svg",
+  },
 };
 
 export type ThemeType = typeof lightTheme;

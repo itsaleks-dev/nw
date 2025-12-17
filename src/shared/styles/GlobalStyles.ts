@@ -25,14 +25,15 @@ export const GlobalStyles = createGlobalStyle`
 
     body {
         font-family: "Montserrat", system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
-        background: #ffffff;
-        color: #242424;
+        background-color: transparent;
+        color: ${({ theme }) => theme.colors.text.primary};
         -webkit-font-smoothing: antialiased;
     }
 
     a {
         text-decoration: none;
         color: inherit;
+        transition: color 0.35s ease
     }
 
     button,
@@ -40,5 +41,6 @@ export const GlobalStyles = createGlobalStyle`
     textarea,
     select {
         font-family: inherit;
+        color: inherit;
     }
 `;

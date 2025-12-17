@@ -24,7 +24,13 @@ export function ThemeProvider({ children }: Props) {
     localStorage.setItem(STORAGE_KEY, mode);
   }, [mode]);
 
-  const theme = useMemo(() => (mode === "dark" ? darkTheme : lightTheme), [mode]);
+  const theme = useMemo(
+    () => ({
+      ...(mode === "dark" ? darkTheme : lightTheme),
+      mode,
+    }),
+    [mode]
+  );
 
   return (
     <ThemeContext.Provider value={{ mode, toggle }}>
