@@ -1,4 +1,4 @@
-import { FormSchema } from "@/shared/ui/form";
+import { FormSchema } from "@/shared/ui/Form";
 
 export const checkoutForm: FormSchema = {
   title: "Оформлення замовлення",

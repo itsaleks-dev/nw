@@ -1,4 +1,4 @@
-import type { PaginationQuery, PaginatedResponse } from "@/shared/ui/pagination";
+import type { PaginationQuery, PaginatedResponse } from "@/shared/ui/Pagination";
 
 export function applyPagination<T>(items: T[], query?: PaginationQuery): PaginatedResponse<T> {
   const page = query?.page && query.page > 0 ? query.page : 1;

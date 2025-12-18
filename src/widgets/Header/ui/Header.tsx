@@ -1,9 +1,15 @@
+import { useAppDispatch } from "@/app/store";
+
+import { openCart } from "@/features/cart/model";
+
 import { Container } from "@/shared/layout/Container";
 
 import { HeaderRoot, HeaderInner, Logo, Nav, Actions } from "./Header.styled";
-import { ThemeToggle } from "@/shared/ui/theme-toggle";
+import { ThemeToggle } from "@/shared/ui/ThemeToggle";
 
 export function Header() {
+  const dispatch = useAppDispatch();
+
   return (
     <HeaderRoot>
       <Container>
@@ -27,7 +33,7 @@ export function Header() {
             <button>
               <img src="/icons/user.svg" alt="user" />
             </button>
-            <button>
+            <button type="button" onClick={() => dispatch(openCart())}>
               <img src="/icons/cart.svg" alt="cart" />
             </button>
           </Actions>

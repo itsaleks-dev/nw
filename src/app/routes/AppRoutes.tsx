@@ -1,9 +1,6 @@
 import { Routes, Route } from "react-router-dom";
 import { MainLayout } from "../layouts/MainLayout";
-
-function HomePage() {
-  return <h1>Hello</h1>;
-}
+import { HomePage } from "@/pages/Home/HomePage";
 
 export function AppRoutes() {
   return (

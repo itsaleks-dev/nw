@@ -1,13 +1,13 @@
-const API_URL = import.meta.env.VITE_API_URL;
+const API_URL = import.meta.env.VITE_API_URL ?? "/api";
 
-if (!API_URL) {
+if (import.meta.env.DEV && !import.meta.env.VITE_API_URL) {
   console.warn("[ENV] VITE_API_URL is not defined. Falling back to '/api'.");
 }
 
 export const ENV = {
   APP_NAME: "Newsha Shop",
 
-  API_URL: API_URL ?? "/api",
+  API_URL,
 
   MODE: import.meta.env.MODE,
   IS_DEV: import.meta.env.DEV,
