@@ -7,8 +7,8 @@ import { useToast } from "@/features/toast/model";
 
 import { animateFlyToCart } from "@/shared/lib";
 
-import type { ProductPreview } from "@/entities/products";
-import { MIN_PRICE_CATEGORY } from "../constants";
+import type { ProductPreview } from "@/entities/products/model";
+import { MIN_PRICE_CATEGORY } from "@/features/products/ui/constants";
 
 export function useProductCard(product: ProductPreview, categoryId?: string | null) {
   const dispatch = useAppDispatch();

@@ -1,4 +1,4 @@
-import type { Product } from "@/entities/products";
+import type { Product } from "@/entities/products/model";
 
 export function applySearch(products: Product[], search?: string): Product[] {
   if (!search?.trim()) {

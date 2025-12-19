@@ -1,6 +1,6 @@
 import { createSlice, type PayloadAction } from "@reduxjs/toolkit";
 
-import type { ProductPreview } from "@/entities/products";
+import type { ProductPreview } from "@/entities/products/model";
 
 import type { ProductState } from "@/features/products/domain";
 import { toPreview } from "@/features/products/domain";

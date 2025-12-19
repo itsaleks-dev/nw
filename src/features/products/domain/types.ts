@@ -1,4 +1,4 @@
-import type { Product, ProductPreview } from "@/entities/products";
+import type { Product, ProductPreview } from "@/entities/products/model";
 
 export type ProductStatus = "idle" | "loading" | "succeeded" | "failed";
 

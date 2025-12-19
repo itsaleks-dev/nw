@@ -1,15 +1,11 @@
-import type { Category } from "./types";
-
-export interface CategoryNode extends Category {
-  children: CategoryNode[];
-}
+import type { Category, CategoryNode } from "./types";
 
 export function buildCategoryTree(
   categories: Category[],
   parentId: string | null = null
 ): CategoryNode[] {
   return categories
-    .filter((c) => c.parentId === parentId)
+    .filter((c) => (c.parentId ?? null) === parentId)
     .sort((a, b) => a.order - b.order)
     .map((category) => ({
       ...category,

@@ -17,7 +17,7 @@ export function HeroSection() {
   return (
     <HeroSectionWrapper>
       <HeroCard>
-        <HeroImage src="/images/homebanner.jpg" alt="NEWSHA Professional Haircare" />
+        <HeroImage src="/images/banner.png" alt="NEWSHA Professional Haircare" />
 
         <Overlay />
 

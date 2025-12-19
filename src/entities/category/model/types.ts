@@ -4,7 +4,11 @@ export type Category = {
   slug: string;
   description?: string;
   image?: string;
-  parentId?: string | null;
+  parentId: string | null;
   isActive: boolean;
   order: number;
 };
+
+export interface CategoryNode extends Category {
+  children: CategoryNode[];
+}

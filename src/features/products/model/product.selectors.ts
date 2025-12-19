@@ -1,6 +1,6 @@
 import { createSelector } from "@reduxjs/toolkit";
 import type { RootState } from "@/app/store";
-import type { Product } from "@/entities/products";
+import type { Product } from "@/entities/products/model";
 
 const selectProductState = (state: RootState) => state.product;
 

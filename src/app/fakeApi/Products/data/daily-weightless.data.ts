@@ -1,5 +1,5 @@
-import type { Product } from "@/entities/products";
-import { ProductVolume } from "@/entities/products";
+import type { Product } from "@/entities/products/model";
+import { ProductVolume } from "@/entities/products/model";
 
 export const PRODUCT_DAILY_WEIGHTLESS: Product = {
   id: "prod-daily-weightless-conditioner",

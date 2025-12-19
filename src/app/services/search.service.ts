@@ -1,7 +1,7 @@
 import { LocalSearchRepository } from "@/features/search/infrastructure";
 import { createSearchProductsUseCase } from "@/features/search/domain";
 
-import type { Product } from "@/entities/products";
+import type { Product } from "@/entities/products/model";
 import type { SearchParams, SearchResult } from "@/features/search/domain";
 
 export function createSearchService() {

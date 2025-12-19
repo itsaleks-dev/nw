@@ -3,7 +3,7 @@ import { useEffect, useState } from "react";
 import { useAppDispatch, useAppSelector } from "@/app/store/hooks";
 
 import { restoreSession } from "@/features/auth";
-import { fetchCart } from "@/features/cart";
+import { fetchCart } from "@/features/cart/model";
 import { selectSessionLoaded } from "@/features/auth/model/auth.selectors";
 
 export function useAppBootstrap() {

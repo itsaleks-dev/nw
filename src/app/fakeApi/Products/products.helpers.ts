@@ -1,5 +1,5 @@
-import type { Product } from "@/entities/products";
-import { enrichProductWithAutoTags } from "@/entities/products";
+import type { Product } from "@/entities/products/model";
+import { enrichProductWithAutoTags } from "@/entities/products/model";
 
 export function autoFillNeedsAndCondition(product: Product): Product {
   const mapped = enrichProductWithAutoTags(product);

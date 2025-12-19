@@ -18,7 +18,6 @@ export const HeroImage = styled.img`
   height: 100%;
   display: block;
   object-fit: cover;
-  object-position: center 0;
 `;
 
 export const Overlay = styled.div`

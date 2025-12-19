@@ -1,4 +1,4 @@
-import type { Product } from "@/entities/products";
+import type { Product } from "@/entities/products/model";
 
 import { normalizeSearchText } from "./normalizeSearchText";
 import { cyrToLat } from "./cyrToLat";

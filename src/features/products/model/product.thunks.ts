@@ -3,7 +3,7 @@ import { createAsyncThunk } from "@reduxjs/toolkit";
 import { productsApi } from "@/app/fakeApi/Products";
 import { DEFAULT_USERS } from "@/app/fakeApi/Users/data/users.data";
 
-import type { Product, ProductPreview } from "@/entities/products";
+import type { Product, ProductPreview } from "@/entities/products/model";
 import type { PaginationQuery, PaginatedResponse } from "@/shared/ui/Pagination";
 
 const ADMIN = DEFAULT_USERS.find((u) => u.id === "admin")!;

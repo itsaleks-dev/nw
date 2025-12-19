@@ -1,6 +1,6 @@
 import type { ReactNode } from "react";
 
-import { AppLoader } from "@/shared/ui/app-loader";
+import { AppLoader } from "@/shared/ui/AppLoader";
 import { useAppBootstrap } from "./useAppBootstrap";
 import { ScrollManager } from "../providers";
 

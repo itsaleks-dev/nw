@@ -38,7 +38,7 @@ export const backgroundDark = {
       hover: "#23262f",
     },
 
-    overlay: "rgba(0, 0, 0, 0.55)",
+    overlay: "rgba(255, 255, 255, 0.55)",
 
     input: {
       default: "#1c1f26",

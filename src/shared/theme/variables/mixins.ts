@@ -1,9 +1,26 @@
 import { css } from "styled-components";
 
+type Mixin = ReturnType<typeof css>;
+
 export const mixins = {
   flexCenter: css`
     display: flex;
     align-items: center;
-    justify-content: center;
+  `,
+
+  flexColumn: css`
+    display: flex;
+    flex-direction: column;
+  `,
+
+  gridHeader: css`
+    display: grid;
+    grid-template-columns: 1fr auto 1fr;
+    align-items: center;
+  `,
+
+  iconsSize: css`
+    width: 22px;
+    height: 22px;
   `,
 } as const;

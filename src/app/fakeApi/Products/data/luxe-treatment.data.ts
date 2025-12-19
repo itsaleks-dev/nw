@@ -1,5 +1,5 @@
-import type { Product } from "@/entities/products";
-import { ProductVolume } from "@/entities/products";
+import type { Product } from "@/entities/products/model";
+import { ProductVolume } from "@/entities/products/model";
 
 export const PRODUCT_LUXE_TREATMENT_OIL: Product = {
   id: "prod-luxe-treatment-oil",

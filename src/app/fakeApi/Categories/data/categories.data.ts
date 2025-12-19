@@ -2,19 +2,11 @@ import type { Category } from "@/entities/category";
 
 export const DEFAULT_CATEGORIES: Category[] = [
   {
-    id: "cat-care",
-    name: "Догляд",
-    slug: "care",
-    isActive: true,
-    parentId: null,
-    order: 1,
-  },
-  {
     id: "cat-care-shampoo-cleansing",
     name: "Шампуні та очищення",
     slug: "shampoo-cleansing",
     isActive: true,
-    parentId: "cat-care",
+    parentId: null,
     order: 2,
   },
   {
@@ -22,7 +14,7 @@ export const DEFAULT_CATEGORIES: Category[] = [
     name: "Кондиціонери",
     slug: "conditioners",
     isActive: true,
-    parentId: "cat-care",
+    parentId: null,
     order: 3,
   },
   {
@@ -30,7 +22,7 @@ export const DEFAULT_CATEGORIES: Category[] = [
     name: "Маски та відновлення",
     slug: "masks-treatment",
     isActive: true,
-    parentId: "cat-care",
+    parentId: null,
     order: 4,
   },
   {
@@ -38,7 +30,7 @@ export const DEFAULT_CATEGORIES: Category[] = [
     name: "Незмивний догляд",
     slug: "leave-in-care",
     isActive: true,
-    parentId: "cat-care",
+    parentId: null,
     order: 5,
   },
   {
@@ -46,7 +38,7 @@ export const DEFAULT_CATEGORIES: Category[] = [
     name: "Олія",
     slug: "oils",
     isActive: true,
-    parentId: "cat-care",
+    parentId: null,
     order: 6,
   },
   {
@@ -54,7 +46,7 @@ export const DEFAULT_CATEGORIES: Category[] = [
     name: "Термозахист",
     slug: "heat-protection",
     isActive: true,
-    parentId: "cat-care",
+    parentId: null,
     order: 7,
   },
   {
@@ -62,7 +54,7 @@ export const DEFAULT_CATEGORIES: Category[] = [
     name: "Лікувальна лінійка",
     slug: "medical-line",
     isActive: true,
-    parentId: "cat-care",
+    parentId: null,
     order: 8,
   },
   {

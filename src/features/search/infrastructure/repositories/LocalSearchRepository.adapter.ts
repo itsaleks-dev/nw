@@ -1,7 +1,7 @@
 import type { SearchRepository, SearchParams } from "@/features/search/domain";
 import type { SearchVariationResult } from "@/features/search/domain";
 
-import type { Product } from "@/entities/products";
+import type { Product } from "@/entities/products/model";
 
 export class LocalSearchRepository implements SearchRepository {
   constructor(private readonly products: Product[]) {}
